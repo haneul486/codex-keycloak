@@ -1,6 +1,6 @@
 # Keycloak Hands-on
 
-> 현재 과정: **2단계 — Docker Compose로 컨테이너 실행**
+> 현재 과정: **3단계 — Realm 이해와 실습 Realm 생성**
 
 이 저장소는 Keycloak을 Docker Compose로 실행하고, Realm·User·Client·Role·OIDC 토큰을 순서대로 실습하기 위한 학습 환경이다.
 
@@ -21,12 +21,35 @@
 |---|---|---|
 | [1단계](docs/01-docker-images.md) | Docker 기초와 Keycloak 이미지 다운로드 | 완료 |
 | [2단계](docs/02-docker-compose.md) | Docker Compose로 컨테이너 실행 | 완료 |
-| 3단계 | Admin Console과 Realm | 예정 |
-| 4단계 | User, Credential, Session | 예정 |
-| 5단계 | OIDC Client 등록 | 예정 |
-| 6단계 | Authorization Code Flow와 JWT | 예정 |
-| 7단계 | Realm Role과 Client Role | 예정 |
-| 8단계 | 운영 환경과 프로젝트 적용 | 예정 |
+| [3단계](docs/03-realm.md) | Admin Console과 Realm | 진행 중 |
+| [4단계](docs/04-user-credential-session.md) | User, Credential, Session | 예정 |
+| [5단계](docs/05-oidc-client.md) | OIDC Client 등록 | 예정 |
+| [6단계](docs/06-authorization-code-jwt.md) | Authorization Code Flow와 JWT | 예정 |
+| [7단계](docs/07-roles.md) | Realm Role과 Client Role | 예정 |
+| [8단계](docs/08-production.md) | 운영 환경과 프로젝트 적용 | 예정 |
+
+## 실무 확장 과정
+
+기본 과정 이후에는 실제 프로젝트 투입을 목표로 다음 순서로 진행한다.
+
+| 단계 | 주제 | 상태 |
+|---|---|---|
+| [9단계](docs/09-application-integration.md) | 주문 관리 시스템 애플리케이션과 API 연동 | 계획됨 |
+| [10단계](docs/10-authentication-security.md) | 인증 보안과 MFA | 계획됨 |
+| [11단계](docs/11-authorization-design.md) | 조직과 권한 모델 설계 | 계획됨 |
+| [12단계](docs/12-identity-federation.md) | LDAP 및 외부 Identity Provider 연동 | 계획됨 |
+| [13단계](docs/13-production-operation.md) | 운영 배포, 관측성, 백업과 업그레이드 | 계획됨 |
+
+### 과정 완료 기준
+
+13단계까지 완료하면 다음 작업을 직접 수행할 수 있는 상태를 목표로 한다.
+
+- Keycloak 기반 OIDC 로그인을 애플리케이션에 연결
+- API에서 JWT를 검증하고 Role 기반 접근 제어 구현
+- MFA, Password Policy, Session과 Token 정책 설정
+- Group, Realm Role, Client Role 기반 권한 모델 설계
+- LDAP 또는 외부 로그인 연동 구조 이해
+- 운영용 Keycloak 이미지 배포와 장애 복구 절차 수립
 
 ## 전체 과정
 
